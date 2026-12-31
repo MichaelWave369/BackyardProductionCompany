@@ -4,6 +4,13 @@
 
 BPC is an original, local-first studio lot and evidence-first pipeline atlas linking independently maintained creative projects. It is not a monolithic replacement for the editing, audio, XR, modeling or film applications.
 
+## Manual local workbenches (additive)
+
+- [FoleyShelf](public/workbenches/foleyshelf/index.html): manually register declared owner-selected narrow PCM WAV **header metadata and byte hash only**, no acoustic analysis, playback, recording, mixing, or media retention.
+- [ScriptCue](public/workbenches/scriptcue/index.html): manually record an invented or authorized cue-plan revision and operator-reported rehearsal timings, with unknown/unrecorded coverage and historical passes kept distinct. No audio/voice, schedule dispatch, editing or production certification.
+
+When BPC is built, open these separate static workbenches via the Studio Lot links. They open new tabs; each has its own in-memory state, manual backup and explicit limitations. They do not send data to BPC's Production Ledger, the Bridge Lab, each other, or any other studio. Neither grants release authority. Original tool MIT notices and source tests remain intact.
+
 ## v0.3 · Production Ledger
 
 BPC now has a **Production Ledger** tab for browser-local, portable production manifests (`bpc.production.v1`). Register user-selected file SHA-256 hashes, plan source-to-destination handoffs, record clearly labeled operator-reported transfer results, and keep human review decisions without implicitly granting publishing or execution rights.
